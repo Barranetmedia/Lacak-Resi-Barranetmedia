@@ -926,8 +926,8 @@
 
     function buildWaDeliveryMessage(item) {
       var totalCod = 'Rp' + Number(item.harga || 0).toLocaleString('id-ID');
-      return "Hallo kak " + item.nama + "! \uD83D\uDE0A\n" +
-        "PESANAN PUPUK kakak dari kami sedang diantar kurir SPX/Shopee, rinciannya sbb:\n\n" +
+      return "Sedang Diantar! \uD83D\uDE0A\n" +
+        "PESANAN PUPUK kak " + item.nama + " dari kami sedang diantar kurir SPX/Shopee, rinciannya sbb:\n\n" +
         "   \uD83E\uDDFENomor resi: \n" +
         "          *" + item.resi + "*\n\n" +
         "   \uD83C\uDFECNama toko: \n" +
